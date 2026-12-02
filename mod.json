@@ -1,0 +1,50 @@
+{
+	"geode": "6.1.0",
+	"gd": {
+		"win": "2.2091",
+		"android": "2.2091",
+		"mac": "2.2091",
+		"ios": "2.2091"
+	},
+	"id": "exodi.jump-buffer",
+	"name": "Jump Buffer",
+	"version": "v0.1.0",
+	"developer": "Exodi-dio",
+	"description": "Extends Geometry Dash's input buffer so a click that lands a few frames early still counts. Timing forgiveness, not autoplay.",
+	"links": {
+		"source": "https://github.com/Exodi-dio/jump-buffer"
+	},
+	"tags": [
+		"cheat",
+		"gameplay"
+	],
+	"settings": {
+		"enabled": {
+			"type": "bool",
+			"name": "Enable Jump Buffer",
+			"description": "Master switch.",
+			"default": true
+		},
+		"buffer-ms": {
+			"type": "int",
+			"name": "Buffer window (ms)",
+			"description": "How long an early click is remembered before it is discarded. 180 ms at 90 Hz is about 16 frames; 100 ms is a modern platformer jump buffer.",
+			"default": 180,
+			"min": 0,
+			"max": 400,
+			"control": "slider"
+		},
+		"buffer-orbs": {
+			"type": "bool",
+			"name": "Buffer orb and ring clicks",
+			"description": "Also remember clicks made just before touching an orb, ring or pad, and fire them on contact. Experimental.",
+			"default": true
+		},
+		"show-hud": {
+			"type": "bool",
+			"name": "Show buffer indicator",
+			"description": "Small corner readout showing the active window and flashing USED when a buffered click is applied.",
+			"default": true
+		}
+	}
+}
